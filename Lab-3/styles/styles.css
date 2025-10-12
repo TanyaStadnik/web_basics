@@ -1,4 +1,5 @@
-h1 { text-align: center; color: red}
+h1 { text-align: center; color: red; font-family:'Trebuchet MS'}
+
 i, em, span, b, strong {
     color: green;
     text-decoration: underline;
@@ -11,4 +12,7 @@ ol, ul {
 img {
     width: 100%;
     max-width: 100%;
+}
+body{ background-color:cornsilk;
+
 }
