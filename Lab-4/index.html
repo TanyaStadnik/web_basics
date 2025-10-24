@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ua">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML-форма</title>
+  </head>
+  <body>
+    <h1> Моя перша HTML-форма</h1> 
+<form action="https://httpbin.org/get" method="get">
+  <label for="firstname">Ім'я: </label>
+    <input type="text" name="firstname" id="firstname">
+  <br><br>
+  <label for=dateofbirth>Дата народження:</label>
+    <input type="date" name="dateofbirth" id="dateofbirth">
+  <br><br>
+  <label for="email">Імейл:</label>
+    <input type="email" name="email" id="email">
+  <br><br>
+  <label for="message">Повідомлення:</label>
+  <textarea name="message" id="message" rows="2" ></textarea>
+   <br><br>
+  <!--Імпути-->
+  <p>Ваші улюблені напої?</p>
+  <label><input type="checkbox" name="drink" value="tea">Чай</label><br
+  <label><input type="checkbox" name="drink" value="water">Вода</label><br>
+  <label><input type="checkbox" name="drink" value="coffee">Кава</label><br>
+  <label><input type="checkbox" name="drink" value="soda">Газировка</label>
+<br><br>
+  <p>Моя національність:</p>
+   <label><input type="radio" name="nation" value="ukrainian">Українець</label><br>
+   <label><input type="radio" name="nation" value="polish">Поляк</label><br>
+   <label><input type="radio" name="nation" value="german">Німець</label><br>
+<br><br>
+  <!--Кнопки-->
+  <button type="submit">Надіслати</button>
+  <button type="reset">Очистити</button>
+ </form>
+<br><br>
+<!--Картинки-->
+<picture>
+  <source media="(max-width: 480px)" srcset="https://picsum.photos/300/500">
+<img src="https://picsum.photos/1000/400" alt="Зображення">
+</picture>
+ 
+  </body>
+</html>
