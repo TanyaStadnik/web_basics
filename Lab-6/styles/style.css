@@ -1,0 +1,55 @@
+body {
+  font-family:"Times New Roman",serif;
+  font-size: 14px;
+  line-height:1.25;
+  color:#777
+}
+/*Вкладені списки*/
+li li {
+  font-style: italic;
+  font-weight:bold;
+}
+/*Заголовки першого та другого рівнів*/
+h1 {
+  font-family:"'Cormorant Infant",serif;
+  letter-spacing:0.5;
+  color:#000;
+  text-transform: capitalize;
+  font-size: 32px;
+}
+h2{
+  font-family:"'Cormorant Infant",serif;
+  letter-spacing:0.5;
+  color:#000;
+  text-transform: capitalize;
+  font-size: 26px;
+  margin-top:60px;
+  margin-bottom:0px;
+}
+/*Для другого абзацу*/
+.double-line {
+  line-height:2;
+}
+/*Пошта*/
+.mail-box {
+  width:150px;
+  background:#E3FFF6;
+  border:5px solid #C2E4C2;
+  padding: 5px 20px;
+  box-sizing: border-box;
+  word-break: break-all;
+}
+p {
+  text-align: justify;
+}
+/*Переваги + зображення*/
+.our-adv{
+  background-image: url('http://picsum.photos/id/357/700/400?blur=5');
+  padding-top:30px;
+  padding-bottom:60px;
+  color:#fff;
+  font-size: 16px;
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:left center;
+}
